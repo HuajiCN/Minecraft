@@ -1,0 +1,58 @@
+# AI Miner Plugin Configuration
+
+# Mining mode: balanced, efficient, treasure
+mining-mode: balanced
+
+# Scan radius for detecting ores and dangers (1-50)
+scan-radius: 10
+
+# Auto return when inventory is full or health is low
+auto-return: true
+
+# Health threshold for auto-return (0-20)
+health-threshold: 6
+
+# Inventory fullness threshold for auto-return (0.0-1.0)
+inventory-threshold: 0.9
+
+# Enable danger avoidance
+danger-avoidance: true
+
+# Mining speed (ticks between actions, 20 = 1 second)
+mining-speed: 20
+
+# Pathfinding settings
+pathfinding:
+  max-iterations: 1000
+  update-interval: 5
+
+# Ore priorities (higher = more valuable)
+ore-priorities:
+  diamond: 100
+  emerald: 90
+  gold: 70
+  lapis: 60
+  redstone: 50
+  iron: 40
+  copper: 30
+  coal: 20
+
+# Danger detection settings
+danger:
+  lava-scan-radius: 8
+  monster-scan-radius: 8
+  void-threshold: 5
+  fire-scan-radius: 8
+  drowning-threshold: 10
+
+# Messages
+messages:
+  activated: "&a[AI Miner] Mining robot activated!"
+  deactivated: "&c[AI Miner] Mining robot deactivated!"
+  mining: "&b[AI Miner] Mining %block%..."
+  danger: "&c[AI Miner] Danger detected! Moving to safety."
+  returning: "&e[AI Miner] Returning home..."
+  full-inventory: "&e[AI Miner] Inventory full, returning home."
+  low-health: "&e[AI Miner] Health low, returning home."
+  deposited: "&a[AI Miner] Items deposited to ender chest."
+  no-path: "&c[AI Miner] Cannot find path to target!"

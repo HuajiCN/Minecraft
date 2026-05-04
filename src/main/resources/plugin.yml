@@ -1,0 +1,18 @@
+name: AIMiner
+version: '1.0.0'
+main: com.aiminer.plugin.AIMinerPlugin
+api-version: '1.20'
+description: AI-driven autonomous mining robot plugin
+author: AIMiner
+commands:
+  aiminer:
+    description: Control the AI mining robot
+    usage: /aiminer <start|stop|status|config>
+    permission: aiminer.control
+permissions:
+  aiminer.control:
+    description: Allows control of the AI mining robot
+    default: op
+  aiminer.spawn:
+    description: Allows spawning a mining robot
+    default: op
